@@ -1,0 +1,31 @@
+Topic: Percentages & Ratios
+Solve comparisons, shares, or growth.
+Example: A invests ₹2000, B invests ₹3000. Ratio = 2:3.
+
+Topic: Profit & Loss
+Calculate cost, selling price, gain/loss %.
+Example: CP = ₹500, SP = ₹600 → Profit% = 20%.
+
+Topic: Simple & Compound Interest
+Interest over time with/without compounding.
+Example: ₹1000 @10% SI for 2 yrs = ₹200.
+
+Topic: Time, Speed, Distance
+Movement, averages, relative speed.
+Example: 60 km in 2 hr → speed = 30 km/h.
+
+Topic: Time & Work
+Work done individually/jointly.
+Example: A = 10 days, B = 20 days → together = 6.67 days.
+
+Topic: Probability & Permutations
+Chances and arrangements.
+Example: 2 coins → P(2 heads) = 1/4.
+
+Topic: Data Interpretation
+Analyze charts, graphs, tables.
+Example: Bar chart sales increase = 20%.
+
+Topic: Number Series & Puzzles
+Identify next numbers or patterns.
+Example: 2, 4, 8, 16 → next = 32.

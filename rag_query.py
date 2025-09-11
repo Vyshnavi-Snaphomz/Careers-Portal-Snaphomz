@@ -35,11 +35,11 @@ def get_relevant_chunks(query, top_k=3, num_candidates=10):
 
 
 #Example
-query = "calculate profit percentage"
-top_chunks = get_relevant_chunks(query, top_k=3)
+# query = "real-estate sales agent"
+# top_chunks = get_relevant_chunks(query, top_k=3)
 
-for i, chunk in enumerate(top_chunks, 1):
-    print(f"Chunk {i}:")
-    print("Topic:", chunk["topic"])
-    print("Content:", chunk["content"][:200], "...\n")
+# for i, chunk in enumerate(top_chunks, 1):
+#     print(f"Chunk {i}:")
+#     print("Topic:", chunk["topic"])
+#     print("Content:", chunk["content"][:200], "...\n")
 

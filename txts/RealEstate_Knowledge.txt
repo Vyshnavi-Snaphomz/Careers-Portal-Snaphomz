@@ -1,0 +1,27 @@
+Topic: Property Types
+Residential, Commercial, Industrial, Land.
+Example: Flat vs Office Space.
+
+Topic: Legal Documentation
+Sale deed, registry, encumbrance certificate.
+Example: Buyer must check title deed.
+
+Topic: RERA & Compliance
+Regulatory norms for builders.
+Example: Projects must be RERA registered.
+
+Topic: Property Valuation
+Factors: location, amenities, demand.
+Example: Sea-facing property = higher price.
+
+Topic: Loan & Mortgage Basics
+Home loan, EMI, LTV ratio.
+Example: 80% loan, 20% down payment.
+
+Topic: Market Trends
+Price appreciation, rental yields.
+Example: IT hub areas see 15% growth.
+
+Topic: Real Estate Sales Cycle
+Lead → Site Visit → Negotiation → Closing.
+Example: Cold call to final agreement.
