@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# OS
+.DS_Store
+
+# dotenv
+.env
+
+# Hugging Face caches
+~/.cache/huggingface/
+
+# PyTorch model checkpoints
+*.pt
+*.bin
+
+
+venv/
+env/
+*.pyc
+__pycache__/
+*.sqlite3
+.env

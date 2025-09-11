@@ -1,0 +1,19 @@
+Topic: Tables
+Interpret tabular data.
+Example: Year 2020 sales = 1000, 2021 = 1200 → % increase = 20%
+
+Topic: Bar Graphs
+Compare data using bars.
+Example: Factory A=500, B=600, C=550 → Most produced: B
+
+Topic: Line Graphs
+Interpret trends over time.
+Example: Sales rise 100→200 Jan→Jun → Average monthly increase = 20
+
+Topic: Pie Charts
+Analyze portions in percentages.
+Example: Market share: A=25%, B=35%, C=40 → Majority: B+C = 75%
+
+Topic: Mixed DI
+Combine tables, graphs, charts.
+Example: Sold 1000, 1200, 1500 units Jan→Mar, $10/unit → Total revenue Q1 = $37,000

@@ -1,0 +1,31 @@
+Topic: Percentages
+Percentage expresses a number as a fraction of 100. 
+Formula: Percentage = (Part / Whole) × 100
+Example: 45 out of 50 → (45/50)*100 = 90%
+
+Topic: Ratio and Proportion
+A ratio compares two quantities; a proportion states that two ratios are equal.
+Example: 2 pencils cost $3. How much for 10 pencils? (2/3) = (10/x) → x=15
+
+Topic: Profit and Loss
+Profit = Selling Price - Cost Price
+Loss = Cost Price - Selling Price
+Profit% = (Profit / Cost Price) × 100
+Example: Buy for $80, sell for $100 → Profit% = 25%
+
+Topic: Simple Interest
+SI = (P × R × T)/100
+Example: Borrow $1000 at 5% for 2 years → SI = $100
+
+Topic: Time, Speed, and Distance
+Speed = Distance / Time
+Example: 120 km in 2 hours → Speed = 60 km/h
+
+Topic: Permutation and Combination
+Permutation = arrangement of objects
+Combination = selection of objects
+Example: 3 books on a shelf → 3! = 6 arrangements
+
+Topic: Probability
+Probability = Favorable outcomes / Total outcomes
+Example: Toss a coin → P(Heads) = 1/2

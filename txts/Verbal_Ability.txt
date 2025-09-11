@@ -1,0 +1,20 @@
+Topic: Synonyms
+Words with similar meanings.
+Example: Happy → Joyful, Cheerful, Content
+
+Topic: Antonyms
+Words with opposite meanings.
+Example: Love → Hate, Detest
+
+Topic: Sentence Completion
+Fill in blanks with correct words.
+Example: The sun _____ in the east → rises
+
+Topic: Reading Comprehension
+Answer questions based on passages.
+Example: "Water cycle: evaporation, condensation, precipitation." 
+Q: What converts vapor to liquid? → Condensation
+
+Topic: Grammar Rules
+Common grammar topics: tenses, articles, prepositions
+Example: He _____ to school every day (go/goes) → goes

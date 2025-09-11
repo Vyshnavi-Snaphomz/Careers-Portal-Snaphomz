@@ -1,0 +1,20 @@
+# Backend & API
+fastapi==0.104.0
+uvicorn[standard]==0.23.2
+
+# MongoDB
+pymongo==4.6.0
+
+# Redis (for caching)
+redis==5.3.1
+
+# Embeddings & LLM
+sentence-transformers==2.2.2
+transformers==4.44.0
+torch==2.2.0
+
+# PDF/text processing (optional)
+PyPDF2==3.0.1
+
+# Utilities
+python-multipart==0.0.6

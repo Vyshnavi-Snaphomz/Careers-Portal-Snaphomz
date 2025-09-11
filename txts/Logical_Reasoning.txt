@@ -1,0 +1,19 @@
+Topic: Blood Relations
+Determine relationships using given statements.
+Example: A is father of B. B is sister of C → A is father of C.
+
+Topic: Direction Sense
+Determine positions using directions.
+Example: Walk 5 km north, 3 km east → Distance = √(5^2 + 3^2) = √34 km
+
+Topic: Series Completion
+Find the next element in a sequence.
+Example: 2, 6, 12, 20 → next = 30 (differences: 4,6,8…)
+
+Topic: Coding-Decoding
+Substitute letters or numbers using a rule.
+Example: CAT → DBU → DOG → EPH (shift +1)
+
+Topic: Syllogisms
+Logical deduction from statements.
+Example: All cats are animals. All animals are mammals. Are all cats mammals? Yes
